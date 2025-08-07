@@ -1,0 +1,18 @@
+fieldset {
+    min-width: 300px;
+    border: 1px solid #ccc;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    background-color: #181818;
+    border-radius: 0.25rem;
+}
+
+legend {
+    font-weight: 700;
+}
+
+.title-style {
+    font-size: 1.5rem;
+}

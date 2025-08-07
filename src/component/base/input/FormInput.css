@@ -1,0 +1,10 @@
+.input {
+    display: flex;
+    flex-direction: column;
+}
+
+input::placeholder {
+    color: #999;
+    font-style: italic;
+    font-size: 0.9rem;
+}
